@@ -10,7 +10,7 @@ subtitle : "WhatsApp Group Invite",
 
 buttonText : "JOIN CHAT",
 
-inviteLink : "https://chat.whatsapp.com/",
+inviteLink : "https://s.shopee.co.id/110vCVbAQA",
 
 avatar : "avatar.jpg"
 
